@@ -6,7 +6,6 @@ Hyper Studio is like Visual Studio.
 * Designer for WinUI is enabled.
 
 # Rules
-* No request for nonsense files.
-
+See [Rules](../Rules).
 # Source
 * Git only.
