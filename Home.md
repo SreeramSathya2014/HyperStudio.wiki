@@ -9,3 +9,7 @@ Hyper Studio is like Visual Studio.
 See [Rules](../wiki/Rules).
 # Source
 * Git only.
+
+# Announcements
+## Sidebar
+See [_Sidebar](../wiki/_Sidebar).
